@@ -1,0 +1,33 @@
+# This file was generated from `meta.yml`, please do not edit manually.
+# Follow the instructions on https://github.com/coq-community/templates to regenerate.
+
+opam-version: "2.0"
+maintainer: "g@gmail.com"
+version: "dev"
+
+homepage: "https://github.com//rocq-geometry"
+dev-repo: "git+https://github.com//rocq-geometry.git"
+bug-reports: "https://github.com//rocq-geometry/issues"
+license: "LGPL-2.1-or-later"
+
+synopsis: "Playing around with some basic geometry proofs"
+description: """
+Using basic geometry to learn proficiency at Rocq."""
+
+build: [make "-j%{jobs}%"]
+install: [make "install"]
+depends: [
+  "coq" {>= "8.18"}
+]
+
+tags: [
+  "category:Mathematics/Geometry/General"
+  "keyword:geometry"
+  "keyword:teaching"
+  "keyword:high school"
+  "keyword:Ptolemy's theorem"
+  "logpath:rocq-geometry"
+]
+authors: [
+  "Adam Barber"
+]

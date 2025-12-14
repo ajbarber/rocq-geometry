@@ -1,0 +1,44 @@
+---
+fullname: rocq-geometry
+shortname: rocq-geometry
+opam_name: rocq-geometry
+action: true
+
+synopsis: Playing around with some basic geometry proofs
+
+description: |-
+  Using basic geometry to learn proficiency at Rocq.
+
+authors:
+- name: Adam Barber 
+  initial: true
+
+opam-file-maintainer: g@gmail.com
+
+opam-file-version: dev
+
+license:
+  fullname: GNU Lesser General Public License v2.1 or later
+  identifier: LGPL-2.1-or-later
+
+supported_coq_versions:
+  text: 8.18 or later
+  opam: '{>= "8.18"}'
+
+tested_coq_opam_versions:
+- version: dev
+- version: '8.20'
+- version: '8.19'
+- version: '8.18'
+
+namespace: rocq-geometry 
+
+keywords:
+- name: geometry
+- name: teaching
+- name: high school
+- name: Ptolemy's theorem
+
+categories:
+- name: Mathematics/Geometry/General
+---
